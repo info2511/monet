@@ -15,3 +15,4 @@ session-workspaces/
 apps/controller/sqlite/*.db
 apps/controller/sqlite/*.db-shm
 apps/controller/sqlite/*.db-wal
+.DS_Store
